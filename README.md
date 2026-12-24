@@ -4,3 +4,5 @@ some phones have the NFC technology, so when the phone and the card are close th
 
 price for the PCB: $18.76
 
+![screenshot1](sscard1.png)
+![screenshot2](sscard2.png)
